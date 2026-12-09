@@ -1,7 +1,7 @@
 PKG_CODE="SSTliconv"
 VERSION="1.19"
 URL="https://ftpmirror.gnu.org/gnu/libiconv/libiconv-1.19.tar.gz"
-SHA256=""
+SHA256="88dd96a8c0464eca144fc791ae60cd31cd8ee78321e67397e25fc095c4a19aa6"
 
 build_libiconv() {
     banner "Building: libiconv ${VERSION}"
